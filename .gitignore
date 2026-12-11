@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Виртуальное окружение (пересоздаётся: python -m venv .venv, затем pip install -r requirements.txt)
+.venv/
+venv/
+
+# Сборка (PyInstaller и т.п.)
+build/
+dist/
+*.spec
+*.egg-info/
+
+# Личные файлы этого компьютера
+settings.json
+*.log
+*.lnk
+
+# Секреты
+.env
+.env.*
+!.env.example
+
+# Локальные настройки Claude Code
+.claude/settings.local.json
+
+# Windows и редакторы
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.swp
